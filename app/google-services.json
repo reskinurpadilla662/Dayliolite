@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "423449331182",
+    "firebase_url": "https://dayliolite-eea30-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "dayliolite-eea30",
+    "storage_bucket": "dayliolite-eea30.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:423449331182:android:e08b17dc2a2151d44e3aff",
+        "android_client_info": {
+          "package_name": "com.example.reski"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "423449331182-7rfh5b1605qbki11qgumbfi7d1ts41t7.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.reski",
+            "certificate_hash": "faab09d989966cc4ef35b01a087d8a38b5961b46"
+          }
+        },
+        {
+          "client_id": "423449331182-19dk0avibk4n8hrrbpu32jb2akfs83au.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBr6z3YnG8szuKit4_ygbQDu9LRa97mcQE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "423449331182-19dk0avibk4n8hrrbpu32jb2akfs83au.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
